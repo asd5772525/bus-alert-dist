@@ -66,7 +66,7 @@ Releases
 
 | 项 | 规则 |
 |---|---|
-| tag | `vX.Y`，与 App `versionName` 一致（去掉 `v`） |
+| tag | `vX.Y.N`（每次推送 main 自动发，N 为编译序号）或手动 tag `vX.Y`，与 App `versionName` 一致（去掉 `v`） |
 | 安装包 | `BusAlert-X.Y.apk`，固定签名证书，可覆盖安装 |
 | Release 说明 | 第一行固定为 `versionCode=N`，其后是本版提交记录 |
 | versionCode | `100 + CI 编译序号`，单调递增 |
